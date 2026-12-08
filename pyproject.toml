@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survey-analytics-kit"
+version = "1.0.0"
+description = "Zero-dependency survey response analytics: CSV cleaning, choice and scale statistics, crosstabs, keyword extraction, and Markdown reports."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "survey-analytics-kit contributors" }]
+keywords = ["survey", "questionnaire", "statistics", "crosstab", "keyword-extraction", "markdown-report"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
